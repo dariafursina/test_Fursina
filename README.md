@@ -1,1 +1,1 @@
-# test_Fursina
+Первый commit проекта
